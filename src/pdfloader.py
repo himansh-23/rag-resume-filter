@@ -14,4 +14,4 @@ def extract_text_from_pdf(pdf_path: str) -> str:
         if page_text:
             text += page_text + "\n"
 
-    return text  # ✅ Outside the loop
+    return text  
