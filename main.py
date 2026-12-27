@@ -9,21 +9,21 @@ from src.prompt_builder import build_prompt
 
 
 def main():
-    # text = extract_text_from_pdf("documets/Himanshu_Prajapati_Resume.pdf")
-    # chunks = split_text(text, chunk_size=500, overlap=100)
-    # embeddings = generate_embeddings(chunks)
+    text = extract_text_from_pdf("documets/Himanshu_Prajapati_Resume.pdf")
+    chunks = split_text(text, chunk_size=500, overlap=100)
+    embeddings = generate_embeddings(chunks)
     
-    # print("Embedding shape:", embeddings.shape)
+    print("Embedding shape:", embeddings.shape)
     
    
 
     vector_store = VectorStore()
 
-    # vector_store.add_documents(
-    #     chunks=chunks,
-    #     embeddings=embeddings,
-    #     source="documets/Himanshu_Prajapati_Resume.pdf"
-    # )
+    vector_store.add_documents(
+        chunks=chunks,
+        embeddings=embeddings,
+        source="documets/Himanshu_Prajapati_Resume.pdf"
+    )
 
 
     question = "What experience does Himanshu have with Apache Kafka? if has give his mobile number from resume"
